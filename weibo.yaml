@@ -1,0 +1,17 @@
+proxies:
+  - name: "weibo"
+    type: vless
+    server: xui.yidian666.top
+    port: 44381
+    uuid: e9f70f18-51ef-42d1-8d4f-0fd3707ead8f
+    cipher: none
+    flow: ""
+    udp: true
+    tls: true
+    servername: xui.yidian666.top
+    skip-cert-verify: false
+    network: ws
+    ws-opts:
+      path: "/"
+      headers:
+        Host: tobe.vip.weibo.com
